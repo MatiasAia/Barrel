@@ -1319,6 +1319,13 @@ MonoBehaviour:
     cannonLevel: 0
     gorilaLevel: 0
     barrelsLevel: 0
+    weapons:
+    - weaponType: 0
+      damageLevel: 1
+      rateOfFireLevel: 1
+    - weaponType: 1
+      damageLevel: 1
+      rateOfFireLevel: 1
 --- !u!4 &1515660865
 Transform:
   m_ObjectHideFlags: 0
@@ -1974,10 +1981,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6819346294181074759, guid: f7f3491f42364fc478cdc6a8aa6c19a9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7013735740361785384, guid: f7f3491f42364fc478cdc6a8aa6c19a9, type: 3}
-      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8782940946592149549, guid: f7f3491f42364fc478cdc6a8aa6c19a9, type: 3}
